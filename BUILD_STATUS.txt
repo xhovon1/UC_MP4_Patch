@@ -1,0 +1,11 @@
+UC MP4 Patch build status
+
+Source project: assembled.
+Archive integrity: checked after packaging.
+Manifest/resource XML: parsed successfully.
+Java source structural sanity: balanced braces/parentheses.
+APK compilation: NOT completed. The preparation environment has no Android SDK and Gradle 8.9 could not be downloaded because outbound DNS/network access is unavailable.
+
+Open the project on Windows in Android Studio with JDK 17 and Android SDK 35, then run Build > Build APK(s). The included gradlew.bat targets Gradle 8.9.
+
+The exact installed UC Browser 15.6.8.1502 APK/splits were not provided or reverse-engineered. The included hooks cover Android WebView download callbacks and Android DownloadManager requests; UC private/native player paths may require extra target-specific hooks.
